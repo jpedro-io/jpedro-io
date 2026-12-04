@@ -5,7 +5,7 @@
   <rect x="346" y="30" width="1.2" height="135" fill="#2f3549"/>
 
   <g transform="translate(86.5, 0)">
-    <text x="0" y="78" text-anchor="middle" fill="#70a5fd" font-size="29" font-weight="700">266</text>
+    <text x="0" y="78" text-anchor="middle" fill="#70a5fd" font-size="29" font-weight="700">267</text>
     <text x="0" y="114" text-anchor="middle" fill="#70a5fd" font-size="13.5" font-weight="600">Total Contributions</text>
     <text x="0" y="144" text-anchor="middle" fill="#38bdae" font-size="11.5">Nov 16, 2023 - Present</text>
   </g>
@@ -21,8 +21,8 @@
   </g>
 
   <g transform="translate(433.5, 0)">
-    <text x="0" y="78" text-anchor="middle" fill="#70a5fd" font-size="29" font-weight="700">4</text>
+    <text x="0" y="78" text-anchor="middle" fill="#70a5fd" font-size="29" font-weight="700">6</text>
     <text x="0" y="114" text-anchor="middle" fill="#70a5fd" font-size="13.5" font-weight="600">Longest Streak</text>
-    <text x="0" y="144" text-anchor="middle" fill="#38bdae" font-size="11.5">Nov 15 - Nov 18</text>
+    <text x="0" y="144" text-anchor="middle" fill="#38bdae" font-size="11.5">Nov 5 - Nov 10</text>
   </g>
 </svg>
