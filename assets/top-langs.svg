@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="195" viewBox="0 0 375 195" font-family="'Segoe UI', Ubuntu, -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif">
+  <rect x="0.5" y="0.5" width="374" height="194" rx="9.5" fill="#1a1b27" stroke="#292e42" stroke-width="1"/>
+  <text x="25" y="34" fill="#70a5fd" font-size="17" font-weight="700">Most Used Languages</text>
+  <defs>
+    <clipPath id="lang-bar-clip">
+      <rect x="25" y="54" width="325" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="25.00" y="54" width="190.12" height="10" fill="#e34c26"/><rect x="215.12" y="54" width="78.15" height="10" fill="#f1e05a"/><rect x="293.27" y="54" width="21.89" height="10" fill="#663399"/><rect x="315.16" y="54" width="21.05" height="10" fill="#3572A5"/><rect x="336.21" y="54" width="13.79" height="10" fill="#3178c6"/>
+  </g>
+  
+  <g transform="translate(25, 92)">
+    <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
+    <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">HTML</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">58.5%</text>
+  </g>
+  <g transform="translate(190, 92)">
+    <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
+    <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">JavaScript</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">24.0%</text>
+  </g>
+  <g transform="translate(25, 119)">
+    <circle cx="5" cy="-4" r="5" fill="#663399"/>
+    <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">CSS</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">6.7%</text>
+  </g>
+  <g transform="translate(190, 119)">
+    <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
+    <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">Python</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">6.5%</text>
+  </g>
+  <g transform="translate(25, 146)">
+    <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
+    <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">TypeScript</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">4.2%</text>
+  </g>
+</svg>

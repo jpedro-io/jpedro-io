@@ -21,16 +21,16 @@ Welcome to my GitHub profile! I am passionate about technology and always lookin
 ## 📊 Commit panel
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=jpedro-io&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats"/>
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jpedro-io&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img height="185" src="./assets/github-stats.svg" alt="GitHub stats"/>
+  <img height="185" src="./assets/top-langs.svg" alt="Top languages"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jpedro-io&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph"/>
+  <img width="836" src="./assets/activity-graph.svg" alt="Activity graph"/>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=jpedro-io&theme=tokyonight&hide_border=true" alt="Streak"/>
+  <img height="185" src="./assets/streak-stats.svg" alt="Streak"/>
 </div>
 
 ---
