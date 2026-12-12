@@ -7,32 +7,42 @@
     </clipPath>
   </defs>
   <g clip-path="url(#lang-bar-clip)">
-    <rect x="25.00" y="54" width="194.40" height="10" fill="#e34c26"/><rect x="219.40" y="54" width="75.11" height="10" fill="#f1e05a"/><rect x="294.51" y="54" width="21.39" height="10" fill="#3572A5"/><rect x="315.89" y="54" width="20.92" height="10" fill="#663399"/><rect x="336.81" y="54" width="13.19" height="10" fill="#3178c6"/>
+    <rect x="25.00" y="54" width="173.84" height="10" fill="#e34c26"/><rect x="198.84" y="54" width="68.95" height="10" fill="#f1e05a"/><rect x="267.80" y="54" width="25.77" height="10" fill="#663399"/><rect x="293.56" y="54" width="19.29" height="10" fill="#b07219"/><rect x="312.86" y="54" width="19.12" height="10" fill="#3572A5"/><rect x="331.98" y="54" width="14.39" height="10" fill="#3178c6"/><rect x="346.37" y="54" width="3.63" height="10" fill="#a91e50"/>
   </g>
   
   <g transform="translate(25, 92)">
     <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
     <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">HTML</text>
-    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">59.8%</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">53.5%</text>
   </g>
   <g transform="translate(190, 92)">
     <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
     <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">JavaScript</text>
-    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">23.1%</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">21.2%</text>
   </g>
   <g transform="translate(25, 119)">
-    <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
-    <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">Python</text>
-    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">6.6%</text>
-  </g>
-  <g transform="translate(190, 119)">
     <circle cx="5" cy="-4" r="5" fill="#663399"/>
     <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">CSS</text>
-    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">6.4%</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">7.9%</text>
+  </g>
+  <g transform="translate(190, 119)">
+    <circle cx="5" cy="-4" r="5" fill="#b07219"/>
+    <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">Java</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">5.9%</text>
   </g>
   <g transform="translate(25, 146)">
+    <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
+    <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">Python</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">5.9%</text>
+  </g>
+  <g transform="translate(190, 146)">
     <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
     <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">TypeScript</text>
-    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">4.1%</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">4.4%</text>
+  </g>
+  <g transform="translate(25, 173)">
+    <circle cx="5" cy="-4" r="5" fill="#a91e50"/>
+    <text x="16" y="0" fill="#c0caf5" font-size="12.5" font-weight="600">EJS</text>
+    <text x="148" y="0" text-anchor="end" fill="#7dcfff" font-size="12" font-weight="600">1.1%</text>
   </g>
 </svg>

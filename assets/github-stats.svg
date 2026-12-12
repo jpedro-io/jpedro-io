@@ -10,17 +10,17 @@
   <g transform="translate(25, 88)">
     <g transform="translate(0, -12)"><rect x="0.5" y="7" width="15" height="2.2" rx="1" fill="#38bdae"/><circle cx="8" cy="8.1" r="4.5" fill="#38bdae"/><circle cx="8" cy="8.1" r="2.1" fill="#1a1b27"/></g>
     <text x="26" y="0" fill="#a9b1d6" font-size="13.5" font-weight="600">Total Commits (2026):</text>
-    <text x="235" y="0" fill="#c0caf5" font-size="13.5" font-weight="700">264</text>
+    <text x="235" y="0" fill="#c0caf5" font-size="13.5" font-weight="700">282</text>
   </g>
   <g transform="translate(25, 113)">
     <g transform="translate(0, -12)"><rect x="1" y="9" width="3.2" height="6" rx="1" fill="#38bdae"/><rect x="6.4" y="5" width="3.2" height="10" rx="1" fill="#38bdae"/><rect x="11.8" y="1.5" width="3.2" height="13.5" rx="1" fill="#38bdae"/></g>
     <text x="26" y="0" fill="#a9b1d6" font-size="13.5" font-weight="600">Total Contributions:</text>
-    <text x="235" y="0" fill="#c0caf5" font-size="13.5" font-weight="700">280</text>
+    <text x="235" y="0" fill="#c0caf5" font-size="13.5" font-weight="700">300</text>
   </g>
   <g transform="translate(25, 138)">
     <g transform="translate(0, -12)"><rect x="2" y="1" width="12" height="14" rx="2" fill="#38bdae"/><rect x="4" y="3" width="8" height="10" rx="1" fill="#1a1b27"/><rect x="5.5" y="5" width="5" height="1.8" rx="0.8" fill="#38bdae"/><rect x="5.5" y="8.2" width="3.5" height="1.8" rx="0.8" fill="#38bdae"/></g>
     <text x="26" y="0" fill="#a9b1d6" font-size="13.5" font-weight="600">Public Repositories:</text>
-    <text x="235" y="0" fill="#c0caf5" font-size="13.5" font-weight="700">14</text>
+    <text x="235" y="0" fill="#c0caf5" font-size="13.5" font-weight="700">16</text>
   </g>
   <g transform="translate(25, 163)">
     <g transform="translate(0, -12)"><circle cx="8" cy="8" r="6.5" fill="#38bdae"/><circle cx="8" cy="8" r="4.3" fill="#1a1b27"/><rect x="7.1" y="4.8" width="1.8" height="4" rx="0.8" fill="#38bdae"/><circle cx="8" cy="10.8" r="1.1" fill="#38bdae"/></g>
