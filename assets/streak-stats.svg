@@ -5,7 +5,7 @@
   <rect x="346" y="30" width="1.2" height="135" fill="#2f3549"/>
 
   <g transform="translate(86.5, 0)">
-    <text x="0" y="78" text-anchor="middle" fill="#70a5fd" font-size="29" font-weight="700">300</text>
+    <text x="0" y="78" text-anchor="middle" fill="#70a5fd" font-size="29" font-weight="700">307</text>
     <text x="0" y="114" text-anchor="middle" fill="#70a5fd" font-size="13.5" font-weight="600">Total Contributions</text>
     <text x="0" y="144" text-anchor="middle" fill="#38bdae" font-size="11.5">Nov 16, 2023 - Present</text>
   </g>
